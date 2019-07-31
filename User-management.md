@@ -98,20 +98,25 @@ returns null.
 
 **Response:** `961663b6f80212d09190459bb59cf0932889a5f9`
 
-## List Users
+## Get User
 
-Sends a web request to list all registered users on the database. Only the system administrator can list all
-registered users.
+Sends a web request to select the user data by its id. Only the system administrator can view any user, otherwise the logged user can only select his data.
 
-**Base URL:** `{{site_url}}/nameless_log.php/users?uAction=list`
+**Base URL:** `{{site_url}}/nameless_log.php/users?uAction=get_user`
 
 **Verbose:** `POST`
 
 | PARAMS||
 |---|---|
-| uAction | list|
+| uAction | get_user|
 
-**Body:** `NONE`
+**Body:** 
+
+```
+{
+   "userId" : 16
+}
+```
 
 **Response:** 
 
