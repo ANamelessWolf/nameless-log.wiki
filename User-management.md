@@ -3,6 +3,11 @@ Endpoints for retrieving information about users or to run tasks that involves a
 
 **Base URL:** `{{site_url}}/nameless_log.php/users`
 
+## Index
+
+* [login](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#login)
+* [logout](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#logout)
+
 ## Login 
 
 Sends a web request with the login credentials that allows to connect in to the chat system. If the system identifies the user the system retrieves a token. This token will be used in future transactions.
