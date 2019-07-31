@@ -56,3 +56,25 @@ Sends a web request that logouts the current user from the system.
 **Base URL:** `{{site_url}}/nameless_log.php/users?uAction=logout`
 
 **Verbose:** `POST`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+| PARAMS||
+|---|---|
+| uAction | logout|
+
+**Body:** `NONE`
+
+**Response:**
+
+`Ok Response`
+
+```json
+{
+    "succeed": true,
+    "token": "0eab83606f92785f7411ce5342adbe5ca5dbcdc4"
+}
+```
+
