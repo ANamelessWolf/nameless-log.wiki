@@ -92,11 +92,58 @@ returns null.
 
 | PARAMS||
 |---|---|
-| uAction | logout|
+| uAction | check_session|
 
 **Body:** `NONE`
 
 **Response:** `961663b6f80212d09190459bb59cf0932889a5f9`
 
+## List Users
 
+Sends a web request to list all registered users on the database. Only the system administrator can list all
+registered users.
+
+**Base URL:** `{{site_url}}/nameless_log.php/users?uAction=list`
+
+**Verbose:** `POST`
+
+| PARAMS||
+|---|---|
+| uAction | list|
+
+**Body:** `NONE`
+
+**Response:** 
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "message": "Selection succeed",
+    "result": [
+        {
+            "userId": 16,
+            "username": "nameless",
+            "pass": "dafb02df0abdcd65dfc8150241652b0018206300"
+        }
+    ],
+    "size": 1,
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "Error executing the service.You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
 
