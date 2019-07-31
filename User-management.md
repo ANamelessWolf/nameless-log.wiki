@@ -26,7 +26,7 @@ Sends a web request with the login credentials that allows to connect in to the 
 ```json
 {
     "username": "nameless",
-    "pass": "Necron98"
+    "pass": "pass123"
 }
 ```
 **Response:**
