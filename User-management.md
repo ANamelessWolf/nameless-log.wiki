@@ -74,7 +74,7 @@ Sends a web request that logouts the current user from the system.
 ```json
 {
     "succeed": true,
-    "token": "0eab83606f92785f7411ce5342adbe5ca5dbcdc4"
+    "message": "Logged out from the system"
 }
 ```
 
