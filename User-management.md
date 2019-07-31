@@ -24,8 +24,6 @@ Sends a web request with the login credentials that allows to connect in to the 
 |---|---|
 | uAction | login |
 
-
-
 **Body:** 
 
 ```json
@@ -82,4 +80,23 @@ Sends a web request that logouts the current user from the system.
     "message": "Logged out from the system"
 }
 ```
+
+## Check Session
+
+Sends a web request to select the user access token. When the user is not logged this request
+returns null.
+
+**Base URL:** `{{site_url}}/nameless_log.php/users?uAction=check_session`
+
+**Verbose:** `POST`
+
+| PARAMS||
+|---|---|
+| uAction | logout|
+
+**Body:** `NONE`
+
+**Response:** `961663b6f80212d09190459bb59cf0932889a5f9`
+
+
 
