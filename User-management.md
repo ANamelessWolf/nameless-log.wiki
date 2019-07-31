@@ -9,6 +9,8 @@ Sends a web request with the login credentials that allows to connect in to the 
 
 **Base URL:** `{{site_url}}/nameless_log.php/users?uAction=login`
 
+**Verbose:** `POST`
+
 | HEADERS ||
 |---|---|
 | Content-Type |application/json |
@@ -16,6 +18,8 @@ Sends a web request with the login credentials that allows to connect in to the 
 | PARAMS||
 |---|---|
 | uAction | login |
+
+
 
 **Body:** 
 
@@ -45,3 +49,10 @@ Sends a web request with the login credentials that allows to connect in to the 
 }
 ```
 
+## Logout
+
+Sends a web request that logouts the current user from the system. 
+
+**Base URL:** `{{site_url}}/nameless_log.php/users?uAction=logout`
+
+**Verbose:** `POST`
