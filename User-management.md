@@ -1,0 +1,47 @@
+# User service
+Endpoints for retrieving information about users or to run tasks that involves a user.
+
+**Base URL:** `{{site_url}}/nameless_log.php/users`
+
+## Login 
+
+Sends a web request with the login credentials that allows to connect in to the chat system. If the system identifies the user the system retrieves a token. This token will be used in future transactions.
+
+**Base URL:** `{{site_url}}/nameless_log.php/users?uAction=login`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+| PARAMS||
+|---|---|
+| uAction | login |
+
+**Body:** 
+
+```json
+{
+    "username": "nameless",
+    "pass": "Necron98"
+}
+```
+**Response:**
+
+`Ok Response`
+
+```json
+{
+    "succeed": true,
+    "token": "0eab83606f92785f7411ce5342adbe5ca5dbcdc4"
+}
+```
+
+`Error Response`
+
+```json
+{
+    "succeed": false,
+    "error": "Invalid login, check your credentials"
+}
+```
+
