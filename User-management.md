@@ -5,8 +5,18 @@ Endpoints for retrieving information about users or to run tasks that involves a
 
 ## Index
 
+### POST 
+
 * [login](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#login)
 * [logout](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#logout)
+* [session](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#check-session)
+* [list](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#list-users)
+* [get](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#get-user)
+* [update](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#update-user)
+
+### PUT
+
+### DELETE
 
 ## Login 
 
@@ -135,6 +145,108 @@ Sends a web request to select the user data by its id. Only the system administr
         }
     ],
     "size": 1,
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "Error executing the service.You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
+
+## Update User
+
+Sends a web request that allows to update the user data. The user is selected by its id. Only the system administrator can update any user, otherwise the logged user can only update his data. Currently the user table only allows to update the user password.
+
+**Base URL:** `{{site_url}}/nameless_log.php/users
+
+**Verbose:** `POST`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+**Body:** 
+
+```
+{
+  "values": {
+	"pass": "Necron98"
+  },
+  "condition": 16
+}
+```
+
+**Response:** 
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "succeed": true,
+    "affected_rows": 0,
+    "result": [],
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "Error executing the service.You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
+
+## Register User
+
+Sends a web request that allows to create a new user data. Only the system administrator can create new users.
+
+**Base URL:** `{{site_url}}/nameless_log.php/users
+
+**Verbose:** `POST`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+**Body:** 
+
+```
+{
+  "values": {
+	"pass": "Necron98"
+  },
+  "condition": 16
+}
+```
+
+**Response:** 
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "succeed": true,
+    "affected_rows": 0,
+    "result": [],
     "error": null
 }
 ```
