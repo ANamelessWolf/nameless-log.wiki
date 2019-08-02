@@ -135,12 +135,12 @@ user to the list. The web request receive the id of a registered user.
 
 ## Remove contact
 
-Sends a web request that adds a registered user to the contact list. Only the administrator can add a registered
-user to the list. The web request receive the id of a registered user.
+Sends a web request that removes an user from the contact list. Only the administrator can remove users.
+The web request receive the id of a registered user.
 
 **Base URL:** `{{site_url}}/nameless_log.php/contacts`
 
-**Verbose:** `PUT`
+**Verbose:** `DELETE`
 
 | HEADERS ||
 |---|---|
@@ -150,14 +150,7 @@ user to the list. The web request receive the id of a registered user.
 
 ```json
 {
-  "insert_values": {
-    "columns": [
-      "userId"
-    ],
-    "values": {
-      "userId":19
-    }
-  }
+  "condition": 19
 }
 ```
 
@@ -183,17 +176,6 @@ user to the list. The web request receive the id of a registered user.
 ```json
 {
     "message": "You don't have permission for accessing this service",
-    "result": [],
-    "size": 0,
-    "error": null
-}
-```
-
-**Status Code:** `400 Bad Request`
-
-```json
-{
-    "message": "Error processing the request. The user id is not valid.",
     "result": [],
     "size": 0,
     "error": null
