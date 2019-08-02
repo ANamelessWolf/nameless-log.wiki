@@ -1,6 +1,6 @@
 # Services
 
-## [User](https://github.com/ANamelessWolf/nameless-log/wiki/User-management)
+## [Users](https://github.com/ANamelessWolf/nameless-log/wiki/User-management)
 * [login](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#login)
 * [logout](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#logout)
 * [session](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#check-session)
@@ -9,5 +9,5 @@
 * [update](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#update-user)
 * [register](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#register-user)
 * [delete](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#delete-user)
-## [Contact]()
+## [Contacts]()
 ## [Chat]()
