@@ -7,7 +7,7 @@ Endpoints for retrieving information about users or to run tasks that involves a
 
 |Verbose|---|---|---|---|---|---|
 |---|---|---|---|---|---|---|
-| **POST** | [login](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#login)|[logout](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#logout)|[session](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#check-session)|[list](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#list-users)|[get](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#get-user)|[get](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#get-user)|[update](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#update-user)
+| **POST** | [login](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#login)|[logout](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#logout)|[session](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#check-session)|[list](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#list-users)|[get](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#get-user)|[update](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#update-user)
 |**PUT**|[register](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#register-user)|-|-|-|-|-|
 |**DELETE**|[delete](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#delete-user)|-|-|-|-|-|
 
