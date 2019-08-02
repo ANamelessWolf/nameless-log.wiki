@@ -11,9 +11,9 @@ This services manage the access to the contact list.
 
 |Verbose|---|
 |---|---|
-|**GET**| [list](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#list-contacts)
-|**PUT**|[add](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#add-contact)
-|**DELETE**|[remove](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#remove-contact)
+|**GET**| [list](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#List-contacts)
+|**PUT**|[add](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#Add-contact)
+|**DELETE**|[remove](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#Remove-contact)
 
 ## List contacts
 
@@ -66,3 +66,69 @@ Sends a web request that list all registered users on the contact list. Any regi
 }
 ```
 
+## Add contact
+
+Sends a web request that adds a registered user to the contact list. Only the administrator can add a registered
+user to the list. The web request receive the id of a registered user.
+
+**Base URL:** `{{site_url}}/nameless_log.php/contacts`
+
+**Verbose:** `PUT`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+**Body:** 
+
+```json
+{
+  "insert_values": {
+    "columns": [
+      "userId"
+    ],
+    "values": {
+      "userId":19
+    }
+  }
+}
+```
+
+**Response:**
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "succeed": true,
+    "affected_rows": 1,
+    "result": [],
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
+
+**Status Code:** `400 Bad Request`
+
+```json
+{
+    "message": "Error executing the service.Error Processing Request, Bad query: Duplicate entry '19' for key 'userId'.",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
