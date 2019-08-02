@@ -1,6 +1,6 @@
 # Services
 
-## [User]()
+## [User](https://github.com/ANamelessWolf/nameless-log/wiki/User-management)
 * [login](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#login)
 * [logout](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#logout)
 * [session](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#check-session)
