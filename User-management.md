@@ -15,8 +15,10 @@ Endpoints for retrieving information about users or to run tasks that involves a
 * [update](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#update-user)
 
 ### PUT
+* [register](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#register-user)
 
 ### DELETE
+* [register](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#delete-user)
 
 ## Login 
 
@@ -107,6 +109,59 @@ returns null.
 **Body:** `NONE`
 
 **Response:** `961663b6f80212d09190459bb59cf0932889a5f9`
+
+## List Users
+
+Sends a web request to select all user data. Only the system administrator can execute this command.
+
+**Base URL:** `{{site_url}}/nameless_log.php/users?uAction=list`
+
+**Verbose:** `POST`
+
+| PARAMS||
+|---|---|
+| uAction | list|
+
+**Body:** `NONE`
+
+**Response:** 
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "message": "Selection succeed",
+    "result": [
+        {
+            "userId": 1,
+            "username": "nameless",
+            "pass": "Necron98"
+        }
+        {
+            "userId": 2,
+            "username": "testUser",
+            "pass": "pass123"
+        }
+    ],
+    "size": 3,
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "Error executing the service.You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
 
 ## Get User
 
@@ -216,10 +271,11 @@ Sends a web request that allows to update the user data. The user is selected by
 ## Register User
 
 Sends a web request that allows to create a new user data. Only the system administrator can create new users.
+The system validate user name duplicates
 
 **Base URL:** `{{site_url}}/nameless_log.php/users
 
-**Verbose:** `POST`
+**Verbose:** `PUT`
 
 | HEADERS ||
 |---|---|
@@ -251,6 +307,19 @@ Sends a web request that allows to create a new user data. Only the system admin
 }
 ```
 
+`Duplicate user`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "succeed": false,
+    "error": "The username is already registered",
+    "affected_rows": 0,
+    "result": []
+}
+```
+
 `Error Response`
 
 **Status Code:** `403 Forbidden`
@@ -263,4 +332,57 @@ Sends a web request that allows to create a new user data. Only the system admin
     "error": null
 }
 ```
+
+## Delete User
+
+Sends a web request that allows to deletes an user. User deletion is run in cascade, will erase all messages written by this user an be removed from all chats. Only the system administrator can delete users. The body receives the id of the user to be deleted as the condition parameter value.
+
+**Base URL:** `{{site_url}}/nameless_log.php/users
+
+**Verbose:** `DELETE`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+**Body:** 
+
+```
+{
+  "condition": 16
+}
+```
+
+**Response:** 
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "succeed": true,
+    "affected_rows": 1,
+    "result": [],
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "Error executing the service.You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
+
+
+
+
+
 
