@@ -1,1 +1,1 @@
-**Services:** [Users](https://github.com/ANamelessWolf/nameless-log/wiki/User-management)
+**Services:** [Users](https://github.com/ANamelessWolf/nameless-log/wiki/User-management),[Contacts](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-Management)
