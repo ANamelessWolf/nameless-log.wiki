@@ -17,4 +17,11 @@
 * [add](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#Add-contact)
 * [remove](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#Remove-contact)
 
-## [Chat]()
+## [Chat](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management)
+* [member list](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#List-members)
+* [chat list](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#List-chats)
+* [update chat](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Update-chat)
+* [create chat](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Create-chat)
+* [delete chat](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Delete-chat)
+* [add member](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Add-member)
+* [remove member](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Remove-member)
