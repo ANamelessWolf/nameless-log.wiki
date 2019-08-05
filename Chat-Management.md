@@ -79,7 +79,7 @@ Sends a web request that creates a new chat. The chat is created under the curre
 |---|---|
 | Content-Type |application/json |
 
-**Body:** 
+**Body:**
 
 ```json
 {
@@ -136,14 +136,14 @@ The chat can only be renamed by its owner or the administrator. The condition pa
 |---|---|
 | Content-Type |application/json |
 
-**Body:** 
+**Body:**
 
 ```json
 {
-  "values": {
-	"name": "chat_edited"
-  },
-  "condition": 5
+    "values": {
+    "name": "chat_edited"
+    },
+    "condition": 5
 }
 ```
 
@@ -177,7 +177,7 @@ The chat can only be renamed by its owner or the administrator. The condition pa
 
 ## Delete chat
 
-Sends a web request that deletes a chat. 
+Sends a web request that deletes a chat.
 The chat can only be deleted by its owner or the administrator. The condition parameter stores the id of the chat to be deleted.
 
 **Base URL:** `{{site_url}}/nameless_log.php/chat`
@@ -188,7 +188,7 @@ The chat can only be deleted by its owner or the administrator. The condition pa
 |---|---|
 | Content-Type |application/json |
 
-**Body:** 
+**Body:**
 
 ```json
 {
@@ -236,10 +236,10 @@ Sends a web request that list all the members of the given chat. Only members of
 |---|---|
 | Content-Type |application/json |
 
-**Body:** 
+**Body:**
 
 ```json
-{ 
+{
     "chatId": 5
 }
 ```
@@ -342,7 +342,7 @@ The body receives the chat id and user id relation as insert values.
 |---|---|
 | Content-Type |application/json |
 
-**Body:** 
+**Body:**
 
 ```json
  {
@@ -401,7 +401,7 @@ The body receives the chat id and user id relation as insert values. The member 
 |---|---|
 | Content-Type |application/json |
 
-**Body:** 
+**Body:**
 
 ```json
 {

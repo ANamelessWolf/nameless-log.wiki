@@ -4,14 +4,13 @@ Contacts acts as a public list for registered users, the administrator manage th
 
 This services manage the access to the contact list.
 
-
 **Base URL:** `{{site_url}}/nameless_log.php/contacts`
 
 ## Available Services
 
 |Verbose|---|
 |---|---|
-|**GET**| [list](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#List-contacts)
+|**GET**|[list](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#List-contacts)
 |**PUT**|[add](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#Add-contact)
 |**DELETE**|[remove](https://github.com/ANamelessWolf/nameless-log/wiki/Contact-management#Remove-contact)
 
@@ -79,7 +78,7 @@ user to the list. The web request receive the id of a registered user.
 |---|---|
 | Content-Type |application/json |
 
-**Body:** 
+**Body:**
 
 ```json
 {
@@ -146,7 +145,7 @@ The web request receive the id of a registered user.
 |---|---|
 | Content-Type |application/json |
 
-**Body:** 
+**Body:**
 
 ```json
 {

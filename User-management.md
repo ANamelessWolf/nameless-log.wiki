@@ -1,4 +1,5 @@
 # User service
+
 Endpoints for retrieving information about users or to run tasks that involves a user.
 
 **Base URL:** `{{site_url}}/nameless_log.php/users`
@@ -11,7 +12,7 @@ Endpoints for retrieving information about users or to run tasks that involves a
 |**PUT**|[register](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#register-user)|-|-|-|-|-|
 |**DELETE**|[delete](https://github.com/ANamelessWolf/nameless-log/wiki/User-management#delete-user)|-|-|-|-|-|
 
-## Login 
+## Login
 
 Sends a web request with the login credentials that allows to connect in to the chat system. If the system identifies the user the system retrieves a token. This token will be used in future transactions.
 
@@ -27,7 +28,7 @@ Sends a web request with the login credentials that allows to connect in to the 
 |---|---|
 | uAction | login |
 
-**Body:** 
+**Body:**
 
 ```json
 {
@@ -35,6 +36,7 @@ Sends a web request with the login credentials that allows to connect in to the 
     "pass": "pass123"
 }
 ```
+
 **Response:**
 
 `Ok Response`
@@ -57,7 +59,7 @@ Sends a web request with the login credentials that allows to connect in to the 
 
 ## Logout
 
-Sends a web request that logouts the current user from the system. 
+Sends a web request that logouts the current user from the system.
 
 **Base URL:** `{{site_url}}/nameless_log.php/users?uAction=logout`
 
@@ -115,7 +117,7 @@ Sends a web request to select all user data. Only the system administrator can e
 
 **Body:** `NONE`
 
-**Response:** 
+**Response:**
 
 `Ok Response`
 
@@ -128,7 +130,7 @@ Sends a web request to select all user data. Only the system administrator can e
         {
             "userId": 1,
             "username": "nameless",
-            "pass": "Necron98"
+            "pass": "password"
         }
         {
             "userId": 2,
@@ -166,15 +168,15 @@ Sends a web request to select the user data by its id. Only the system administr
 |---|---|
 | uAction | get_user|
 
-**Body:** 
+**Body:**
 
-```
+```json
 {
    "userId" : 16
 }
 ```
 
-**Response:** 
+**Response:**
 
 `Ok Response`
 
@@ -210,7 +212,7 @@ Sends a web request to select the user data by its id. Only the system administr
 
 ## Update User
 
-Sends a web request that allows to update the user data. The user is selected by its id, the condition parameter from the body stores the user id. Only the system administrator can update any user, otherwise the logged user can only update his data. Currently the user table only allows to update the user password. 
+Sends a web request that allows to update the user data. The user is selected by its id, the condition parameter from the body stores the user id. Only the system administrator can update any user, otherwise the logged user can only update his data. Currently the user table only allows to update the user password.
 
 **Base URL:** `{{site_url}}/nameless_log.php/users
 
@@ -220,18 +222,18 @@ Sends a web request that allows to update the user data. The user is selected by
 |---|---|
 | Content-Type |application/json |
 
-**Body:** 
+**Body:**
 
-```
+```json
 {
-  "values": {
-	"pass": "Necron98"
-  },
-  "condition": 16
+    "values": {
+    "pass": "password"
+    },
+    "condition": 16
 }
 ```
 
-**Response:** 
+**Response:**
 
 `Ok Response`
 
@@ -272,18 +274,18 @@ The system validate user name duplicates
 |---|---|
 | Content-Type |application/json |
 
-**Body:** 
+**Body:**
 
-```
+```json
 {
-  "values": {
-	"pass": "Necron98"
-  },
-  "condition": 16
+    "values": {
+    "pass": "password"
+    },
+    "condition": 16
 }
 ```
 
-**Response:** 
+**Response:**
 
 `Ok Response`
 
@@ -336,15 +338,15 @@ Sends a web request that allows to deletes an user. User deletion is run in casc
 |---|---|
 | Content-Type |application/json |
 
-**Body:** 
+**Body:**
 
-```
+```json
 {
   "condition": 16
 }
 ```
 
-**Response:** 
+**Response:**
 
 `Ok Response`
 
@@ -371,9 +373,3 @@ Sends a web request that allows to deletes an user. User deletion is run in casc
     "error": null
 }
 ```
-
-
-
-
-
-
