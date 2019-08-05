@@ -340,7 +340,7 @@ The body receives the chat id and user id relation as insert values.
 ## Remove member
 
 Sends a web request that removes a member from a chat. Only the owner or the administrator can remove members from a chat.
-The body receives the chat id and user id relation as insert values. The user id is store in the condition parameter
+The body receives the chat id and user id relation as insert values. The member id is store in the condition parameter
 
 **Base URL:** `{{site_url}}/nameless_log.php/chat_member`
 
@@ -354,6 +354,7 @@ The body receives the chat id and user id relation as insert values. The user id
 
 ```json
 {
+  "chatId": 11,
   "condition": 6
 }
 ```
