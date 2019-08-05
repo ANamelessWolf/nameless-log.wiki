@@ -12,12 +12,12 @@ For chat member management
 
 ## Available Services
 
-|Verbose|---|---|
-|---|---|---|
-|**GET**| [members](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#List-members)|-|
-|**POST**| [list](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#List-chats)|[update](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Update-chat)
-|**PUT**|[create](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Create-chat)|[add](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Add-member)
-|**DELETE**|[delete](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Delete-chat)|[remove](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Remove-member)
+|Verbose|---|---|---|
+|---|---|---|---|
+|**GET**| [members](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#List-members)|-|-|
+|**POST**| [list](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#List-chats)|[update](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Update-chat)|[chats](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Get-chats)
+|**PUT**|[create](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Create-chat)|[add](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Add-member)|-|
+|**DELETE**|[delete](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Delete-chat)|[remove](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Remove-member)|-|
 
 ## List chats
 
@@ -261,6 +261,57 @@ Sends a web request that list all the members of the given chat. Only members of
         }
     ],
     "size": 1,
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
+
+## Get chats
+
+Sends a web request that list all chats in which the logged user is member.
+
+**Base URL:** `{{site_url}}/nameless_log.php/chat_member?uAction=get_chats`
+
+**Verbose:** `POST`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+**Body:** `NONE`
+
+**Response:**
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "message": "Selection succeed",
+    "result": [
+        {
+            "chatId": 11,
+            "name": "chat_name"
+        },
+        {
+            "chatId": 14,
+            "name": "chat_name"
+        }
+    ],
+    "size": 2,
     "error": null
 }
 ```
