@@ -67,63 +67,9 @@ Sends a web request that list all chats the user has created. The administrator 
 }
 ```
 
-## List members
-
-Sends a web request that list all the members of the given chat. Only members of the chat can view the list of members. The administrator can view the list of members of any chat. The id of the chat is needed in the request body.
-
-**Base URL:** `{{site_url}}/nameless_log.php/chat_member`
-
-**Verbose:** `GET`
-
-| HEADERS ||
-|---|---|
-| Content-Type |application/json |
-
-**Body:** 
-
-```json
-{ 
-    "chatId": 5
-}
-```
-
-**Response:**
-
-`Ok Response`
-
-**Status Code:** `200 OK`
-
-```json
-{
-    "message": "Selection succeed",
-    "result": [
-        {
-            "chatId": 2,
-            "userId": 17,
-            "name": "chat_name"
-        }
-    ],
-    "size": 1,
-    "error": null
-}
-```
-
-`Error Response`
-
-**Status Code:** `403 Forbidden`
-
-```json
-{
-    "message": "You don't have permission for accessing this service",
-    "result": [],
-    "size": 0,
-    "error": null
-}
-```
-
 ## Create chat
 
-Sends a web request that creates a new chat. The cat is created under the current logged user and also the logged user becomes the first member of the chat. The body receives the insertion values.
+Sends a web request that creates a new chat. The chat is created under the current logged user and also the logged user becomes the first member of the chat. The body receives the insertion values.
 
 **Base URL:** `{{site_url}}/nameless_log.php/chat`
 
@@ -179,6 +125,263 @@ Sends a web request that creates a new chat. The cat is created under the curren
 
 ## Update chat
 
-## Add member
+Sends a web request that updates a chat. Currently only the chat name is updated.
+The chat can only be renamed by its owner or the administrator. The condition parameter stores the id of the chat to update.
+
+**Base URL:** `{{site_url}}/nameless_log.php/chat`
+
+**Verbose:** `POST`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+**Body:** 
+
+```json
+{
+  "values": {
+	"name": "chat_edited"
+  },
+  "condition": 5
+}
+```
+
+**Response:**
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "succeed": true,
+    "affected_rows": 1,
+    "result": [],
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
+
 ## Delete chat
+
+Sends a web request that deletes a chat. 
+The chat can only be deleted by its owner or the administrator. The condition parameter stores the id of the chat to be deleted.
+
+**Base URL:** `{{site_url}}/nameless_log.php/chat`
+
+**Verbose:** `DELETE`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+**Body:** 
+
+```json
+{
+  "condition": 5
+}
+```
+
+**Response:**
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "succeed": true,
+    "affected_rows": 1,
+    "result": [],
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
+
+## List members
+
+Sends a web request that list all the members of the given chat. Only members of the chat can view the list of members. The administrator can view the list of members of any chat. The id of the chat is needed in the request body.
+
+**Base URL:** `{{site_url}}/nameless_log.php/chat_member`
+
+**Verbose:** `GET`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+**Body:** 
+
+```json
+{ 
+    "chatId": 5
+}
+```
+
+**Response:**
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "message": "Selection succeed",
+    "result": [
+        {
+            "chatId": 2,
+            "userId": 17,
+            "name": "chat_name"
+        }
+    ],
+    "size": 1,
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
+
+## Add member
+
+Sends a web request that adds a member to chat. Only the owner or the administrator can add members to a chat.
+The body receives the chat id and user id relation as insert values.
+
+**Base URL:** `{{site_url}}/nameless_log.php/chat_member`
+
+**Verbose:** `PUT`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+**Body:** 
+
+```json
+ {
+  "chatId":2,
+  "insert_values": {
+    "columns": [
+      "chatId",
+      "userId"
+    ],
+    "values": {
+      "chatId": "2",
+      "userId": "17"
+    }
+  }
+ }
+```
+
+**Response:**
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "succeed": true,
+    "affected_rows": 1,
+    "result": [],
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
+
 ## Remove member
+
+Sends a web request that removes a member from a chat. Only the owner or the administrator can remove members from a chat.
+The body receives the chat id and user id relation as insert values. The user id is store in the condition parameter
+
+**Base URL:** `{{site_url}}/nameless_log.php/chat_member`
+
+**Verbose:** `DELETE`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+**Body:** 
+
+```json
+{
+  "condition": 6
+}
+```
+
+**Response:**
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "succeed": true,
+    "affected_rows": 1,
+    "result": [],
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
