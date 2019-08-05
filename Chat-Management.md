@@ -121,9 +121,64 @@ Sends a web request that list all the members of the given chat. Only members of
 }
 ```
 
+## Create chat
+
+Sends a web request that creates a new chat. The cat is created under the current logged user and also the logged user becomes the first member of the chat. The body receives the insertion values.
+
+**Base URL:** `{{site_url}}/nameless_log.php/chat`
+
+**Verbose:** `PUT`
+
+| HEADERS ||
+|---|---|
+| Content-Type |application/json |
+
+**Body:** 
+
+```json
+{
+  "insert_values": {
+    "columns": [
+      "name",
+      "userId"
+    ],
+    "values": {
+      "name": "chat_name"
+    }
+  }
+}
+```
+
+**Response:**
+
+`Ok Response`
+
+**Status Code:** `200 OK`
+
+```json
+{
+    "succeed": true,
+    "affected_rows": 1,
+    "result": [],
+    "error": null
+}
+```
+
+`Error Response`
+
+**Status Code:** `403 Forbidden`
+
+```json
+{
+    "message": "You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
 
 ## Update chat
-## Create chat
+
 ## Add member
 ## Delete chat
 ## Remove member
