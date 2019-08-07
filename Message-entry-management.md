@@ -264,15 +264,6 @@ The chat id is passed on the URL. The entry id is passed in the condition parame
 }
 ```
 
-```json
-{
-"succeed": false,
-"error": "The entry can not be deleted with the current user",
-"affected_rows": 0,
-"result": []
-}
-```
-
 `Error Response`
 
 **Status Code:** `403 Forbidden`
@@ -280,6 +271,19 @@ The chat id is passed on the URL. The entry id is passed in the condition parame
 ```json
 {
     "message": "Error executing the service.You don't have permission for accessing this service",
+    "result": [],
+    "size": 0,
+    "error": null
+}
+```
+
+`When trying to delete an entry of another user`
+
+**Status Code:** `400 Bad Request`
+
+```json
+{
+    "message": "Error executing the service.The entry can not be deleted with the current user",
     "result": [],
     "size": 0,
     "error": null
