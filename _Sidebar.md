@@ -27,3 +27,10 @@
 * [delete chat](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Delete-chat)
 * [add member](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Add-member)
 * [remove member](https://github.com/ANamelessWolf/nameless-log/wiki/Chat-Management#Remove-member)
+
+## [Message entries](https://github.com/ANamelessWolf/nameless-log/wiki/Message-entry-management)
+
+* [list](https://github.com/ANamelessWolf/nameless-log/wiki/Message-entry-management#list-entries)
+* [last-ten](https://github.com/ANamelessWolf/nameless-log/wiki/Message-entry-management#last-ten-entries)
+* [add](https://github.com/ANamelessWolf/nameless-log/wiki/Message-entry-management#add-entry)
+* [remove](https://github.com/ANamelessWolf/nameless-log/wiki/Message-entry-management#remove-entry)
