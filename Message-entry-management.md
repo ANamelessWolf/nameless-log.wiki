@@ -10,7 +10,7 @@ Endpoints for listing, adding or removing message entries in to a chat.
 |---|---|---|
 | **POST** | [list](https://github.com/ANamelessWolf/nameless-log/wiki/Message-entry-management#list-entries)|[last-ten](https://github.com/ANamelessWolf/nameless-log/wiki/Message-entry-management#last-ten-entries)
 |**PUT**|[add](https://github.com/ANamelessWolf/nameless-log/wiki/Message-entry-management#add-entry)|-|-|
-|**DELETE**|[remove](https://github.com/ANamelessWolf/nameless-log/wiki/Message-entry-management#delete-entry)|-|-|
+|**DELETE**|[remove](https://github.com/ANamelessWolf/nameless-log/wiki/Message-entry-management#remove-entry)|-|-|
 
 ## List entries
 
