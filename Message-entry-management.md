@@ -264,6 +264,15 @@ The chat id is passed on the URL. The entry id is passed in the condition parame
 }
 ```
 
+```json
+{
+"succeed": false,
+"error": "The entry can not be deleted with the current user",
+"affected_rows": 0,
+"result": []
+}
+```
+
 `Error Response`
 
 **Status Code:** `403 Forbidden`
