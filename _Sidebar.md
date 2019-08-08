@@ -1,3 +1,5 @@
+# [Project structure](https://github.com/ANamelessWolf/nameless-log/wiki/Project-structure)
+
 # Services
 
 ## [Users](https://github.com/ANamelessWolf/nameless-log/wiki/User-management)
