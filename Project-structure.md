@@ -1,4 +1,8 @@
 # Project structure
+
+## SQL folder
+
+A copy of the SQL folder can be found on the `../SQL` folder.
  
 ## Backend structure
 
