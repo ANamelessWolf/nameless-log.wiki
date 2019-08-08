@@ -82,9 +82,9 @@ Located on the `src/utils/`, this folder saves utility functions and classes. He
 
 Located on the `src/cmd/` contains PHP scripts used to install the application
 
-### model
+### Model folder
 
-The model data used inside the services
+Located on the `src/model/`, contains the model data used inside the services. Currently used for the chat and user access.
 
 ### Table definition folder
 
