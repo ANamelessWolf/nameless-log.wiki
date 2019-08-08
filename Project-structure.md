@@ -2,7 +2,7 @@
 
 ## SQL folder
 
-A copy of the SQL folder can be found on the `../SQL` folder.
+A copy of the SQL folder can be found on the [../SQL](https://github.com/ANamelessWolf/nameless-log/tree/master/sql) folder.
  
 ## Backend structure
 
